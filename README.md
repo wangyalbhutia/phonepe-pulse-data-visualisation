@@ -7,20 +7,30 @@ built in **Tableau Public** as an internship project.
 
 **[Open the live Tableau Public dashboard](https://public.tableau.com/views/PhonePePulseDataVisualisationandExploration2018-Q12022-Q4/1Overview)**
 
-## Headline findings (2018-Q1 – 2022-Q4)
+## Five findings (2018-Q1 – 2022-Q4)
 
-- **71,723,727,320 transactions** worth **₹121,405,928,105,736** (₹121.41 lakh crore)
-- Average ticket value: **₹1,692.69**
-- **433,946,553 registered users** at 2022-Q4 (quarter-end snapshot, up from
-  46,877,653 in 2018-Q1 — a 9.26× increase)
-- Merchant payments rose from **4.0%** of transaction count in 2018-Q1 to
-  **54.6%** in 2022-Q4, while recharge & bill payments fell from 54.0% to 8.2%
-- Maharashtra, Karnataka and Telangana lead overall; the top 5 states account
-  for **55.2%** of all transactions
-- 2022 alone recorded more transactions than 2018–2021 combined; the only
-  quarterly dip was 2020-Q2, during the COVID-19 lockdown period
-- Device brands (to 2022-Q1): Xiaomi leads with 23.71% share, followed by
-  Vivo (20.71%) and Samsung (17.67%)
+1. **Most of the growth came at the end.** PhonePe recorded
+   71,723,727,320 transactions worth ₹121.41 lakh crore over the five years,
+   and 2022 alone contributed 39.30 billion of them — more than 2018–2021
+   combined (32.42 billion). The average transaction was worth ₹1,692.69.
+2. **What people pay for changed completely.** In 2018-Q1, recharge and bill
+   payments were 54.0% of transactions and merchant payments only 4.0%. By
+   2022-Q4 that had flipped: merchant payments were 54.6% and recharge and
+   bills had fallen to 8.2%.
+3. **The biggest type depends on whether you count payments or rupees.**
+   Peer-to-peer payments are 40.6% of transaction count but 80.1% of the
+   amount, while merchant payments are 46.2% of count and only 15.8% of
+   amount — lots of small merchant payments, fewer but much larger transfers
+   between people.
+4. **Activity is concentrated in a few states.** The top 5 states account
+   for 55.1% of all transactions. Maharashtra leads with 14.5%, followed by
+   Karnataka (13.3%) and Telangana (12.7%), so the national picture is mostly
+   the story of these states.
+5. **The registered base grew even when transactions dipped.**
+   Registered users rose 9.26×, from 46,877,326 in 2018-Q1 to 433,946,553 in
+   2022-Q4. Transactions fell 10.7% in 2020-Q2, during the COVID-19 lockdown
+   period — the only quarterly dip — but registered users still grew that
+   quarter.
 
 ## Dashboards
 
@@ -36,6 +46,29 @@ The Tableau workbook contains five dashboards and 14 worksheets:
 
 Year · Quarter · Year Quarter · State · District · Transaction Type · Brand ·
 Metric Selector · Top N · State Type
+
+### Dashboard actions
+
+The charts on each dashboard are linked, so exploring one chart updates the
+others:
+
+- **Overview** — clicking a state on the map filters the KPI cards, quarterly
+  trend and top-states chart to that state; hovering a state highlights it in
+  the top-states chart. The registered-users KPI stays national, because it
+  is a national quarter-end snapshot with no state breakdown in that view.
+- **Geo Explorer** — clicking a state on the transactions map filters the
+  top-districts chart to that state; hovering a state on either map
+  highlights the same state on the other map and in the district chart.
+- **Users & Devices** — clicking a state on the registered-users map filters
+  the device-brand chart to that state.
+- **Transactions** — clicking a state in the top-states chart filters the
+  quarterly trend and transaction-type mix to that state.
+- **Growth & Rankings** — clicking a state in the state-growth chart filters
+  the top-districts chart to that state, and hovering highlights its
+  districts.
+
+Clearing the selection (clicking the state again, or pressing Esc) removes
+the filter and restores the all-India totals.
 
 ## Repository structure
 
@@ -54,8 +87,6 @@ data/
 docs/
   PhonePe_Pulse_Project_Report.pdf          Full project report
   PhonePe_Pulse_Presentation.pptx           Presentation with speaker notes
-  PhonePe_Pulse_Tableau_Build_Guide.pdf     Step-by-step Tableau build guide
-  PhonePe_Pulse_Tableau_Build_Guide.md      Build guide (Markdown source)
 ```
 
 ## Data and methodology
@@ -77,8 +108,8 @@ docs/
 - Open `dashboard/PhonePe_Pulse_Interactive_Dashboard.html` in any browser —
   it works offline with the India choropleth and working dropdown filters
 - Open `dashboard/PhonePe_Pulse_Tableau_Dashboard.twbx` in Tableau Desktop /
-  Tableau Public Edition, or follow `docs/PhonePe_Pulse_Tableau_Build_Guide.pdf`
-  to rebuild it in Tableau Public web authoring (no install needed)
+  Tableau Public Edition, or use the live Tableau Public dashboard linked
+  above (no install needed)
 
 ## Limitations
 
